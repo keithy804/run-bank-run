@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-11-30T19:58:15Z",
+  "updated_at": "2026-12-02T04:00:25Z",
   "prices": {
     "BARC.L": {
       "name": "Barclays",
-      "price": 411.15,
-      "change_pct_1d": 0.02,
-      "change_pct_5d": -0.15,
-      "change_pct_30d": -1.52,
+      "price": NaN,
+      "change_pct_1d": NaN,
+      "change_pct_5d": NaN,
+      "change_pct_30d": NaN,
       "week_52_high": 538.3,
       "week_52_low": 361.35,
       "history_90d": [
@@ -74,16 +74,17 @@
         391.15,
         401.5,
         411.05,
-        411.15
+        411.15,
+        NaN
       ],
       "status": "green"
     },
     "LLOY.L": {
       "name": "Lloyds",
-      "price": 96.06,
-      "change_pct_1d": -1.07,
-      "change_pct_5d": -0.31,
-      "change_pct_30d": -6.78,
+      "price": NaN,
+      "change_pct_1d": NaN,
+      "change_pct_5d": NaN,
+      "change_pct_30d": NaN,
       "week_52_high": 123.1,
       "week_52_low": 84.64,
       "history_90d": [
@@ -151,16 +152,17 @@
         93.6,
         96.18,
         97.1,
-        96.06
+        96.06,
+        NaN
       ],
       "status": "green"
     },
     "NWG.L": {
       "name": "NatWest",
-      "price": 596.8,
-      "change_pct_1d": -0.53,
-      "change_pct_5d": 0.98,
-      "change_pct_30d": -7.9,
+      "price": NaN,
+      "change_pct_1d": NaN,
+      "change_pct_5d": NaN,
+      "change_pct_30d": NaN,
       "week_52_high": 788.2,
       "week_52_low": 504.41,
       "history_90d": [
@@ -228,16 +230,17 @@
         574.2,
         591.2,
         600.0,
-        596.8
+        596.8,
+        NaN
       ],
       "status": "green"
     },
     "HSBA.L": {
       "name": "HSBC",
-      "price": 1259.4,
-      "change_pct_1d": -0.74,
-      "change_pct_5d": -1.15,
-      "change_pct_30d": -9.86,
+      "price": NaN,
+      "change_pct_1d": NaN,
+      "change_pct_5d": NaN,
+      "change_pct_30d": NaN,
       "week_52_high": 1610.0,
       "week_52_low": 1049.2,
       "history_90d": [
@@ -305,16 +308,16 @@
         1217.2,
         1245.4,
         1268.8,
-        1259.4
+        1259.4,
+        NaN
       ],
       "status": "green"
     }
   },
   "sonia": {
-    "rate": 3.9857,
+    "rate": 3.9859,
     "change_1d": 0.0002,
     "history_90d": [
-      3.731,
       3.7307,
       3.7312,
       3.7316,
@@ -403,7 +406,8 @@
       3.9847,
       3.9861,
       3.9855,
-      3.9857
+      3.9857,
+      3.9859
     ],
     "status": "green"
   },
