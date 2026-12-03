@@ -1,17 +1,15 @@
 {
-  "updated_at": "2026-12-02T04:00:25Z",
+  "updated_at": "2026-12-03T08:42:34Z",
   "prices": {
     "BARC.L": {
       "name": "Barclays",
-      "price": NaN,
-      "change_pct_1d": NaN,
-      "change_pct_5d": NaN,
-      "change_pct_30d": NaN,
+      "price": 417.4,
+      "change_pct_1d": 0.1,
+      "change_pct_5d": 3.96,
+      "change_pct_30d": 1.94,
       "week_52_high": 538.3,
       "week_52_low": 361.35,
       "history_90d": [
-        486.1,
-        483.45,
         493.4,
         496.65,
         499.65,
@@ -75,21 +73,21 @@
         401.5,
         411.05,
         411.15,
-        NaN
+        415.25,
+        417.0,
+        417.4
       ],
       "status": "green"
     },
     "LLOY.L": {
       "name": "Lloyds",
-      "price": NaN,
-      "change_pct_1d": NaN,
-      "change_pct_5d": NaN,
-      "change_pct_30d": NaN,
+      "price": 95.58,
+      "change_pct_1d": 0.17,
+      "change_pct_5d": -0.62,
+      "change_pct_30d": -4.8,
       "week_52_high": 123.1,
       "week_52_low": 84.64,
       "history_90d": [
-        110.55,
-        110.45,
         112.45,
         112.6,
         113.35,
@@ -153,21 +151,21 @@
         96.18,
         97.1,
         96.06,
-        NaN
+        96.04,
+        95.42,
+        95.58
       ],
       "status": "green"
     },
     "NWG.L": {
       "name": "NatWest",
-      "price": NaN,
-      "change_pct_1d": NaN,
-      "change_pct_5d": NaN,
-      "change_pct_30d": NaN,
+      "price": 588.3,
+      "change_pct_1d": -1.39,
+      "change_pct_5d": -0.49,
+      "change_pct_30d": -6.89,
       "week_52_high": 788.2,
       "week_52_low": 504.41,
       "history_90d": [
-        682.8,
-        686.6,
         697.4,
         699.8,
         700.0,
@@ -231,21 +229,21 @@
         591.2,
         600.0,
         596.8,
-        NaN
+        596.8,
+        596.6,
+        588.3
       ],
       "status": "green"
     },
     "HSBA.L": {
       "name": "HSBC",
-      "price": NaN,
-      "change_pct_1d": NaN,
-      "change_pct_5d": NaN,
-      "change_pct_30d": NaN,
+      "price": 1296.8,
+      "change_pct_1d": 0.29,
+      "change_pct_5d": 4.13,
+      "change_pct_30d": -5.1,
       "week_52_high": 1610.0,
       "week_52_low": 1049.2,
       "history_90d": [
-        1533.28,
-        1545.08,
         1563.48,
         1580.08,
         1578.88,
@@ -309,16 +307,17 @@
         1245.4,
         1268.8,
         1259.4,
-        NaN
+        1279.4,
+        1293.0,
+        1296.8
       ],
       "status": "green"
     }
   },
   "sonia": {
-    "rate": 3.9859,
-    "change_1d": 0.0002,
+    "rate": 3.9855,
+    "change_1d": -0.0004,
     "history_90d": [
-      3.7307,
       3.7312,
       3.7316,
       3.7313,
@@ -407,11 +406,36 @@
       3.9861,
       3.9855,
       3.9857,
-      3.9859
+      3.9859,
+      3.9855
     ],
     "status": "green"
   },
   "news": [
+    {
+      "title": "Decision on Rosebank oil field likely to be pushed into next year",
+      "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published_at": "Wed, 02 Dec 2026 22:37:03 GMT"
+    },
+    {
+      "title": "Open second bank account in case of cyber shutdown, Britons told",
+      "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published_at": "Wed, 02 Dec 2026 14:48:03 GMT"
+    },
+    {
+      "title": "Open second bank account in case of cyber shutdown, Britons told",
+      "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published_at": "Wed, 02 Dec 2026 14:48:03 GMT"
+    },
+    {
+      "title": "Bank of England submission to the Treasury Committee Inquiry:",
+      "url": "https://www.bankofengland.co.uk/paper/2026/boe-submission-to-the-treasury-committee-inquiry",
+      "source": "Bank of England",
+      "published_at": "Wed, 02 Dec 2026 00:00:00 Z"
+    },
     {
       "title": "Bank of England Weekly Report 28 October 2026",
       "url": "https://www.bankofengland.co.uk/weekly-report/2026/28-october-2026",
@@ -447,30 +471,6 @@
       "url": "https://www.bankofengland.co.uk/weekly-report/2026/18-november-2026",
       "source": "Bank of England",
       "published_at": "Thu, 19 Nov 2026 14:12:46 Z"
-    },
-    {
-      "title": "Bank of England Weekly Report 14 October 2026",
-      "url": "https://www.bankofengland.co.uk/weekly-report/2026/14-october-2026",
-      "source": "Bank of England",
-      "published_at": "Thu, 15 Oct 2026 15:00:00 +0100"
-    },
-    {
-      "title": "Bank of England Weekly Report 11 November 2026",
-      "url": "https://www.bankofengland.co.uk/weekly-report/2026/11-november-2026",
-      "source": "Bank of England",
-      "published_at": "Thu, 12 Nov 2026 15:00:00 Z"
-    },
-    {
-      "title": "Bank of England Weekly Report 7 October 2026",
-      "url": "https://www.bankofengland.co.uk/weekly-report/2026/7-october-2026",
-      "source": "Bank of England",
-      "published_at": "Thu, 08 Oct 2026 15:00:00 +0100"
-    },
-    {
-      "title": "Bank Liabilities Survey - 2026 Q3",
-      "url": "https://www.bankofengland.co.uk/bank-liabilities-survey/2026/2026-q3",
-      "source": "Bank of England",
-      "published_at": "Thu, 08 Oct 2026 09:30:00 +0100"
     }
   ],
   "boe": {
