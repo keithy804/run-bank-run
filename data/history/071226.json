@@ -1,0 +1,60 @@
+{
+  "date": "071226",
+  "updated_at": "2026-12-07T20:31:13Z",
+  "prices": {
+    "BARC.L": {
+      "name": "Barclays",
+      "price": 412.05,
+      "change_pct_1d": -0.23,
+      "change_pct_5d": 0.22,
+      "change_pct_30d": -1.6,
+      "week_52_high": 538.3,
+      "week_52_low": 361.35,
+      "status": "green"
+    },
+    "LLOY.L": {
+      "name": "Lloyds",
+      "price": 94.5,
+      "change_pct_1d": -0.32,
+      "change_pct_5d": -1.62,
+      "change_pct_30d": -7.8,
+      "week_52_high": 123.1,
+      "week_52_low": 84.64,
+      "status": "green"
+    },
+    "NWG.L": {
+      "name": "NatWest",
+      "price": 588.4,
+      "change_pct_1d": 0.44,
+      "change_pct_5d": -1.41,
+      "change_pct_30d": -8.63,
+      "week_52_high": 788.2,
+      "week_52_low": 504.41,
+      "status": "green"
+    },
+    "HSBA.L": {
+      "name": "HSBC",
+      "price": 1261.2,
+      "change_pct_1d": -1.33,
+      "change_pct_5d": 0.14,
+      "change_pct_30d": -7.62,
+      "week_52_high": 1610.0,
+      "week_52_low": 1049.2,
+      "status": "green"
+    }
+  },
+  "sonia": {
+    "rate": 3.986,
+    "change_1d": 0.0001,
+    "status": "green"
+  },
+  "alerts": [
+    {
+      "type": "news_cluster",
+      "bank": null,
+      "severity": "amber",
+      "message": "10 banking-related headlines today"
+    }
+  ],
+  "overall_status": "amber"
+}
