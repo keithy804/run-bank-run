@@ -1,16 +1,15 @@
 {
-  "updated_at": "2026-12-10T23:45:41Z",
+  "updated_at": "2026-12-12T00:11:41Z",
   "prices": {
     "BARC.L": {
       "name": "Barclays",
-      "price": 409.55,
-      "change_pct_1d": -1.93,
-      "change_pct_5d": -1.33,
-      "change_pct_30d": -5.22,
+      "price": NaN,
+      "change_pct_1d": NaN,
+      "change_pct_5d": NaN,
+      "change_pct_30d": NaN,
       "week_52_high": 538.3,
       "week_52_low": 361.35,
       "history_90d": [
-        484.35,
         493.75,
         478.5,
         470.3,
@@ -75,20 +74,20 @@
         412.05,
         411.15,
         417.6,
-        409.55
+        409.55,
+        NaN
       ],
       "status": "green"
     },
     "LLOY.L": {
       "name": "Lloyds",
-      "price": 93.42,
-      "change_pct_1d": -1.85,
-      "change_pct_5d": -1.89,
-      "change_pct_30d": -5.31,
+      "price": NaN,
+      "change_pct_1d": NaN,
+      "change_pct_5d": NaN,
+      "change_pct_30d": NaN,
       "week_52_high": 123.1,
       "week_52_low": 84.64,
       "history_90d": [
-        109.1,
         111.15,
         109.35,
         108.9,
@@ -153,20 +152,20 @@
         94.5,
         94.2,
         95.18,
-        93.42
+        93.42,
+        NaN
       ],
       "status": "green"
     },
     "NWG.L": {
       "name": "NatWest",
-      "price": 587.2,
-      "change_pct_1d": -1.31,
-      "change_pct_5d": 0.1,
-      "change_pct_30d": -7.56,
+      "price": NaN,
+      "change_pct_1d": NaN,
+      "change_pct_5d": NaN,
+      "change_pct_30d": NaN,
       "week_52_high": 788.2,
       "week_52_low": 504.41,
       "history_90d": [
-        682.4,
         697.8,
         682.8,
         689.2,
@@ -231,20 +230,20 @@
         588.4,
         588.2,
         595.0,
-        587.2
+        587.2,
+        NaN
       ],
       "status": "green"
     },
     "HSBA.L": {
       "name": "HSBC",
-      "price": 1245.0,
-      "change_pct_1d": -0.67,
-      "change_pct_5d": -3.64,
-      "change_pct_30d": -3.68,
+      "price": NaN,
+      "change_pct_1d": NaN,
+      "change_pct_5d": NaN,
+      "change_pct_30d": NaN,
       "week_52_high": 1610.0,
-      "week_52_low": 1095.4,
+      "week_52_low": 1106.4,
       "history_90d": [
-        1528.91,
         1552.51,
         1536.71,
         1503.71,
@@ -309,16 +308,16 @@
         1261.2,
         1245.4,
         1253.4,
-        1245.0
+        1245.0,
+        NaN
       ],
       "status": "green"
     }
   },
   "sonia": {
     "rate": 3.9856,
-    "change_1d": -0.0001,
+    "change_1d": 0.0,
     "history_90d": [
-      3.7318,
       3.7313,
       3.7323,
       3.7318,
@@ -407,6 +406,7 @@
       3.986,
       3.9865,
       3.9857,
+      3.9856,
       3.9856
     ],
     "status": "green"
@@ -449,28 +449,28 @@
       "published_at": "Thu, 26 Nov 2026 10:30:00 Z"
     },
     {
-      "title": "Bank of England Weekly Report 21 October 2026",
-      "url": "https://www.bankofengland.co.uk/weekly-report/2026/21-october-2026",
-      "source": "Bank of England",
-      "published_at": "Thu, 22 Oct 2026 15:00:00 +0100"
-    },
-    {
       "title": "Bank of England Weekly Report 18 November 2026",
       "url": "https://www.bankofengland.co.uk/weekly-report/2026/18-november-2026",
       "source": "Bank of England",
       "published_at": "Thu, 19 Nov 2026 14:12:46 Z"
     },
     {
-      "title": "Bank of England Weekly Report 14 October 2026",
-      "url": "https://www.bankofengland.co.uk/weekly-report/2026/14-october-2026",
-      "source": "Bank of England",
-      "published_at": "Thu, 15 Oct 2026 15:00:00 +0100"
-    },
-    {
       "title": "Bank of England Weekly Report 11 November 2026",
       "url": "https://www.bankofengland.co.uk/weekly-report/2026/11-november-2026",
       "source": "Bank of England",
       "published_at": "Thu, 12 Nov 2026 15:00:00 Z"
+    },
+    {
+      "title": "Bank of England Weekly Report 9 December 2026",
+      "url": "https://www.bankofengland.co.uk/weekly-report/2026/9-december-2026",
+      "source": "Bank of England",
+      "published_at": "Thu, 10 Dec 2026 15:00:00 Z"
+    },
+    {
+      "title": "The Bank of England\u2019s wholesale cash distribution market oversight regime - Annual Report 2026",
+      "url": "https://www.bankofengland.co.uk/banknotes/wholesale-cash-supervision/the-boes-wholesale-cash-distribution-market-oversight-regime-annual-report-2026",
+      "source": "Bank of England",
+      "published_at": "Thu, 10 Dec 2026 14:00:00 Z"
     }
   ],
   "boe": {
