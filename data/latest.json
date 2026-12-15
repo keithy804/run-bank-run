@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T00:11:41Z",
+  "updated_at": "2026-12-15T03:14:01Z",
   "prices": {
     "BARC.L": {
       "name": "Barclays",
@@ -10,7 +10,6 @@
       "week_52_high": 538.3,
       "week_52_low": 361.35,
       "history_90d": [
-        493.75,
         478.5,
         470.3,
         475.35,
@@ -75,6 +74,7 @@
         411.15,
         417.6,
         409.55,
+        402.2,
         NaN
       ],
       "status": "green"
@@ -88,7 +88,6 @@
       "week_52_high": 123.1,
       "week_52_low": 84.64,
       "history_90d": [
-        111.15,
         109.35,
         108.9,
         111.25,
@@ -153,6 +152,7 @@
         94.2,
         95.18,
         93.42,
+        91.86,
         NaN
       ],
       "status": "green"
@@ -166,7 +166,6 @@
       "week_52_high": 788.2,
       "week_52_low": 504.41,
       "history_90d": [
-        697.8,
         682.8,
         689.2,
         702.2,
@@ -231,6 +230,7 @@
         588.2,
         595.0,
         587.2,
+        582.0,
         NaN
       ],
       "status": "green"
@@ -244,7 +244,6 @@
       "week_52_high": 1610.0,
       "week_52_low": 1106.4,
       "history_90d": [
-        1552.51,
         1536.71,
         1503.71,
         1507.71,
@@ -309,16 +308,16 @@
         1245.4,
         1253.4,
         1245.0,
+        1218.4,
         NaN
       ],
       "status": "green"
     }
   },
   "sonia": {
-    "rate": 3.9856,
-    "change_1d": 0.0,
+    "rate": 3.9857,
+    "change_1d": 0.0001,
     "history_90d": [
-      3.7313,
       3.7323,
       3.7318,
       3.7315,
@@ -407,17 +406,12 @@
       3.9865,
       3.9857,
       3.9856,
-      3.9856
+      3.9856,
+      3.9857
     ],
     "status": "green"
   },
   "news": [
-    {
-      "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
-      "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "published_at": "Wed, 09 Dec 2026 19:12:42 GMT"
-    },
     {
       "title": "Bank of England submission to the Treasury Committee Inquiry:",
       "url": "https://www.bankofengland.co.uk/paper/2026/boe-submission-to-the-treasury-committee-inquiry",
@@ -471,6 +465,12 @@
       "url": "https://www.bankofengland.co.uk/banknotes/wholesale-cash-supervision/the-boes-wholesale-cash-distribution-market-oversight-regime-annual-report-2026",
       "source": "Bank of England",
       "published_at": "Thu, 10 Dec 2026 14:00:00 Z"
+    },
+    {
+      "title": "Bank of England Weekly Report 4 November 2026",
+      "url": "https://www.bankofengland.co.uk/weekly-report/2026/4-november-2026",
+      "source": "Bank of England",
+      "published_at": "Thu, 05 Nov 2026 15:17:30 Z"
     }
   ],
   "boe": {
