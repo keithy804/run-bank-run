@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T03:14:01Z",
+  "updated_at": "2026-12-16T02:48:53Z",
   "prices": {
     "BARC.L": {
       "name": "Barclays",
@@ -10,7 +10,6 @@
       "week_52_high": 538.3,
       "week_52_low": 361.35,
       "history_90d": [
-        478.5,
         470.3,
         475.35,
         478.85,
@@ -75,6 +74,7 @@
         417.6,
         409.55,
         402.2,
+        400.7,
         NaN
       ],
       "status": "green"
@@ -88,7 +88,6 @@
       "week_52_high": 123.1,
       "week_52_low": 84.64,
       "history_90d": [
-        109.35,
         108.9,
         111.25,
         112.2,
@@ -153,6 +152,7 @@
         95.18,
         93.42,
         91.86,
+        92.04,
         NaN
       ],
       "status": "green"
@@ -166,7 +166,6 @@
       "week_52_high": 788.2,
       "week_52_low": 504.41,
       "history_90d": [
-        682.8,
         689.2,
         702.2,
         712.8,
@@ -231,6 +230,7 @@
         595.0,
         587.2,
         582.0,
+        580.0,
         NaN
       ],
       "status": "green"
@@ -244,7 +244,6 @@
       "week_52_high": 1610.0,
       "week_52_low": 1106.4,
       "history_90d": [
-        1536.71,
         1503.71,
         1507.71,
         1537.31,
@@ -309,16 +308,16 @@
         1253.4,
         1245.0,
         1218.4,
+        1215.2,
         NaN
       ],
       "status": "green"
     }
   },
   "sonia": {
-    "rate": 3.9857,
-    "change_1d": 0.0001,
+    "rate": 3.9863,
+    "change_1d": 0.0006,
     "history_90d": [
-      3.7323,
       3.7318,
       3.7315,
       3.7315,
@@ -407,7 +406,8 @@
       3.9857,
       3.9856,
       3.9856,
-      3.9857
+      3.9857,
+      3.9863
     ],
     "status": "green"
   },
@@ -419,10 +419,22 @@
       "published_at": "Wed, 02 Dec 2026 00:00:00 Z"
     },
     {
-      "title": "Bank of England Weekly Report 28 October 2026",
-      "url": "https://www.bankofengland.co.uk/weekly-report/2026/28-october-2026",
+      "title": "Evaluation of the Bank\u2019s approach to supervising Financial Market Infrastructure",
+      "url": "https://www.bankofengland.co.uk/independent-evaluation-office/evaluation-of-the-banks-approach-to-supervising-fmis",
       "source": "Bank of England",
-      "published_at": "Thu, 29 Oct 2026 15:00:00 Z"
+      "published_at": "Tue, 15 Dec 2026 10:30:00 Z"
+    },
+    {
+      "title": "The Bank of England\u2019s response to the Independent Evaluation Office\u2019s evaluation of the Bank\u2019s approach to FMIs",
+      "url": "https://www.bankofengland.co.uk/independent-evaluation-office/evaluation-of-the-banks-approach-to-supervising-fmis/boes-response-to-the-ieos-evaluation-of-the-banks-approach-to-fmis",
+      "source": "Bank of England",
+      "published_at": "Tue, 15 Dec 2026 10:30:00 Z"
+    },
+    {
+      "title": "First major redesign of euro banknotes revealed",
+      "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published_at": "Tue, 15 Dec 2026 02:21:05 GMT"
     },
     {
       "title": "Bank of England Weekly Report 25 November 2026",
@@ -459,18 +471,6 @@
       "url": "https://www.bankofengland.co.uk/weekly-report/2026/9-december-2026",
       "source": "Bank of England",
       "published_at": "Thu, 10 Dec 2026 15:00:00 Z"
-    },
-    {
-      "title": "The Bank of England\u2019s wholesale cash distribution market oversight regime - Annual Report 2026",
-      "url": "https://www.bankofengland.co.uk/banknotes/wholesale-cash-supervision/the-boes-wholesale-cash-distribution-market-oversight-regime-annual-report-2026",
-      "source": "Bank of England",
-      "published_at": "Thu, 10 Dec 2026 14:00:00 Z"
-    },
-    {
-      "title": "Bank of England Weekly Report 4 November 2026",
-      "url": "https://www.bankofengland.co.uk/weekly-report/2026/4-november-2026",
-      "source": "Bank of England",
-      "published_at": "Thu, 05 Nov 2026 15:17:30 Z"
     }
   ],
   "boe": {
@@ -479,14 +479,9 @@
     "next_ccyb_decision": "Q2 2026",
     "recent_announcements": [
       {
-        "title": "Financial Stability in Focus: Outcomes of the FPC\u2019s review of the bank capital framework",
-        "url": "https://www.bankofengland.co.uk/financial-stability-in-focus/2026/fsif-outcomes-of-the-fpcs-review-of-the-bank-capital-framework",
-        "published_at": "Thu, 26 Nov 2026 10:30:00 Z"
-      },
-      {
-        "title": "Financial Stability Report - November 2026",
-        "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
-        "published_at": "Thu, 26 Nov 2026 10:30:00 Z"
+        "title": "Final sterling-denominated systemic stablecoins policy statement and Code of Practice",
+        "url": "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice",
+        "published_at": "Tue, 15 Dec 2026 09:30:00 Z"
       }
     ]
   },
