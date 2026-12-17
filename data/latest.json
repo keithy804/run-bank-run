@@ -1,16 +1,15 @@
 {
-  "updated_at": "2026-12-16T17:47:19Z",
+  "updated_at": "2026-12-17T13:59:07Z",
   "prices": {
     "BARC.L": {
       "name": "Barclays",
-      "price": 383.0,
-      "change_pct_1d": -0.75,
-      "change_pct_5d": -8.29,
-      "change_pct_30d": -11.89,
+      "price": 390.3,
+      "change_pct_1d": 1.91,
+      "change_pct_5d": -4.7,
+      "change_pct_30d": -7.95,
       "week_52_high": 538.3,
       "week_52_low": 361.35,
       "history_90d": [
-        475.35,
         478.85,
         462.2,
         471.1,
@@ -75,20 +74,20 @@
         402.2,
         400.7,
         385.9,
-        383.0
+        383.0,
+        390.3
       ],
       "status": "green"
     },
     "LLOY.L": {
       "name": "Lloyds",
-      "price": 88.22,
-      "change_pct_1d": -1.23,
-      "change_pct_5d": -7.31,
-      "change_pct_30d": -9.43,
+      "price": 89.6,
+      "change_pct_1d": 1.56,
+      "change_pct_5d": -4.09,
+      "change_pct_30d": -7.57,
       "week_52_high": 123.1,
       "week_52_low": 84.64,
       "history_90d": [
-        111.25,
         112.2,
         108.95,
         110.0,
@@ -153,20 +152,20 @@
         91.86,
         92.04,
         89.32,
-        88.22
+        88.22,
+        89.6
       ],
       "status": "green"
     },
     "NWG.L": {
       "name": "NatWest",
-      "price": 557.8,
-      "change_pct_1d": -1.38,
-      "change_pct_5d": -6.25,
-      "change_pct_30d": -8.71,
+      "price": 565.4,
+      "change_pct_1d": 1.36,
+      "change_pct_5d": -3.71,
+      "change_pct_30d": -4.69,
       "week_52_high": 788.2,
       "week_52_low": 504.41,
       "history_90d": [
-        702.2,
         712.8,
         699.4,
         709.0,
@@ -231,20 +230,20 @@
         582.0,
         580.0,
         565.6,
-        557.8
+        557.8,
+        565.4
       ],
       "status": "green"
     },
     "HSBA.L": {
       "name": "HSBC",
-      "price": 1154.6,
-      "change_pct_1d": -2.17,
-      "change_pct_5d": -7.88,
-      "change_pct_30d": -12.41,
+      "price": 1162.4,
+      "change_pct_1d": 0.68,
+      "change_pct_5d": -6.63,
+      "change_pct_30d": -11.09,
       "week_52_high": 1610.0,
       "week_52_low": 1119.0,
       "history_90d": [
-        1507.71,
         1537.31,
         1512.51,
         1533.71,
@@ -309,16 +308,16 @@
         1218.4,
         1215.2,
         1180.2,
-        1154.6
+        1154.6,
+        1162.4
       ],
       "status": "green"
     }
   },
   "sonia": {
-    "rate": 3.9862,
-    "change_1d": -0.0001,
+    "rate": 3.9852,
+    "change_1d": -0.001,
     "history_90d": [
-      3.7315,
       3.7315,
       3.731,
       3.7308,
@@ -407,7 +406,8 @@
       3.9856,
       3.9857,
       3.9863,
-      3.9862
+      3.9862,
+      3.9852
     ],
     "status": "green"
   },
@@ -429,12 +429,6 @@
       "url": "https://www.bankofengland.co.uk/independent-evaluation-office/evaluation-of-the-banks-approach-to-supervising-fmis",
       "source": "Bank of England",
       "published_at": "Tue, 15 Dec 2026 10:30:00 Z"
-    },
-    {
-      "title": "First major redesign of euro banknotes revealed",
-      "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "published_at": "Tue, 15 Dec 2026 02:21:05 GMT"
     },
     {
       "title": "Bank of England Weekly Report 25 November 2026",
@@ -471,6 +465,12 @@
       "url": "https://www.bankofengland.co.uk/weekly-report/2026/9-december-2026",
       "source": "Bank of England",
       "published_at": "Thu, 10 Dec 2026 15:00:00 Z"
+    },
+    {
+      "title": "The Bank of England\u2019s wholesale cash distribution market oversight regime - Annual Report 2026",
+      "url": "https://www.bankofengland.co.uk/banknotes/wholesale-cash-supervision/the-boes-wholesale-cash-distribution-market-oversight-regime-annual-report-2026",
+      "source": "Bank of England",
+      "published_at": "Thu, 10 Dec 2026 14:00:00 Z"
     }
   ],
   "boe": {
