@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T14:39:47Z",
+  "updated_at": "2026-12-25T14:31:51Z",
   "prices": {
     "BARC.L": {
       "name": "Barclays",
@@ -437,22 +437,22 @@
       "published_at": "Thu, 26 Nov 2026 15:00:00 Z"
     },
     {
-      "title": "Financial Stability Report - November 2026",
-      "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
-      "source": "Bank of England",
-      "published_at": "Thu, 26 Nov 2026 10:30:00 Z"
-    },
-    {
       "title": "Financial Stability in Focus: Outcomes of the FPC\u2019s review of the bank capital framework",
       "url": "https://www.bankofengland.co.uk/financial-stability-in-focus/2026/fsif-outcomes-of-the-fpcs-review-of-the-bank-capital-framework",
       "source": "Bank of England",
       "published_at": "Thu, 26 Nov 2026 10:30:00 Z"
     },
     {
-      "title": "Foodbank welcomes Christmas vouchers to help families",
-      "url": "https://www.bbc.co.uk/news/articles/cxr554yl58nzo?at_medium=RSS&at_campaign=rss",
+      "title": "Financial Stability Report - November 2026",
+      "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+      "source": "Bank of England",
+      "published_at": "Thu, 26 Nov 2026 10:30:00 Z"
+    },
+    {
+      "title": "Council seeks to reassure people over bank details request",
+      "url": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
-      "published_at": "Thu, 24 Dec 2026 06:13:23 GMT"
+      "published_at": "Thu, 24 Dec 2026 15:44:29 GMT"
     },
     {
       "title": "Bank of England Weekly Report 18 November 2026",
