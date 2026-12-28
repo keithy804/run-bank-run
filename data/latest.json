@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T14:31:51Z",
+  "updated_at": "2026-12-28T17:30:49Z",
   "prices": {
     "BARC.L": {
       "name": "Barclays",
@@ -7,8 +7,8 @@
       "change_pct_1d": 0.39,
       "change_pct_5d": 3.16,
       "change_pct_30d": -5.17,
-      "week_52_high": 538.3,
-      "week_52_low": 361.35,
+      "week_52_high": 0.0,
+      "week_52_low": 0.0,
       "history_90d": [
         456.6,
         463.9,
@@ -85,8 +85,8 @@
       "change_pct_1d": 0.53,
       "change_pct_5d": 5.16,
       "change_pct_30d": -3.7,
-      "week_52_high": 123.1,
-      "week_52_low": 84.64,
+      "week_52_high": 0.0,
+      "week_52_low": 0.0,
       "history_90d": [
         107.0,
         108.8,
@@ -163,8 +163,8 @@
       "change_pct_1d": 0.1,
       "change_pct_5d": 4.4,
       "change_pct_30d": 0.13,
-      "week_52_high": 788.2,
-      "week_52_low": 504.41,
+      "week_52_high": 0.0,
+      "week_52_low": 0.0,
       "history_90d": [
         684.6,
         694.4,
@@ -241,8 +241,8 @@
       "change_pct_1d": 1.03,
       "change_pct_5d": 4.66,
       "change_pct_30d": -9.11,
-      "week_52_high": 1610.0,
-      "week_52_low": 1119.0,
+      "week_52_high": 0.0,
+      "week_52_low": 0.0,
       "history_90d": [
         1499.71,
         1512.11,
@@ -449,12 +449,6 @@
       "published_at": "Thu, 26 Nov 2026 10:30:00 Z"
     },
     {
-      "title": "Council seeks to reassure people over bank details request",
-      "url": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "published_at": "Thu, 24 Dec 2026 15:44:29 GMT"
-    },
-    {
       "title": "Bank of England Weekly Report 18 November 2026",
       "url": "https://www.bankofengland.co.uk/weekly-report/2026/18-november-2026",
       "source": "Bank of England",
@@ -471,6 +465,12 @@
       "url": "https://www.bankofengland.co.uk/weekly-report/2026/11-november-2026",
       "source": "Bank of England",
       "published_at": "Thu, 12 Nov 2026 15:00:00 Z"
+    },
+    {
+      "title": "Bank of England Weekly Report 9 December 2026",
+      "url": "https://www.bankofengland.co.uk/weekly-report/2026/9-december-2026",
+      "source": "Bank of England",
+      "published_at": "Thu, 10 Dec 2026 15:00:00 Z"
     }
   ],
   "boe": {
