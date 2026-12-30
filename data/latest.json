@@ -1,16 +1,15 @@
 {
-  "updated_at": "2026-12-29T15:37:51Z",
+  "updated_at": "2026-12-30T14:53:37Z",
   "prices": {
     "BARC.L": {
       "name": "Barclays",
-      "price": 409.25,
-      "change_pct_1d": -0.12,
-      "change_pct_5d": 2.06,
-      "change_pct_30d": -5.12,
+      "price": 411.15,
+      "change_pct_1d": 0.19,
+      "change_pct_5d": 1.64,
+      "change_pct_30d": -3.91,
       "week_52_high": 538.3,
       "week_52_low": 361.35,
       "history_90d": [
-        459.0,
         457.55,
         438.95,
         443.65,
@@ -73,20 +72,20 @@
         403.45,
         408.15,
         409.75,
-        409.25
+        410.35,
+        411.15
       ],
       "status": "green"
     },
     "LLOY.L": {
       "name": "Lloyds",
-      "price": 94.72,
-      "change_pct_1d": 0.08,
-      "change_pct_5d": 3.16,
-      "change_pct_30d": -3.94,
+      "price": 95.26,
+      "change_pct_1d": 0.17,
+      "change_pct_5d": 2.89,
+      "change_pct_30d": -2.93,
       "week_52_high": 123.1,
       "week_52_low": 84.64,
       "history_90d": [
-        107.5,
         106.9,
         102.1,
         104.0,
@@ -149,20 +148,20 @@
         92.98,
         94.14,
         94.64,
-        94.72
+        95.1,
+        95.26
       ],
       "status": "green"
     },
     "NWG.L": {
       "name": "NatWest",
-      "price": 599.8,
-      "change_pct_1d": 0.3,
-      "change_pct_5d": 3.63,
-      "change_pct_30d": -0.03,
+      "price": 602.9,
+      "change_pct_1d": 0.12,
+      "change_pct_5d": 2.95,
+      "change_pct_30d": 1.26,
       "week_52_high": 788.2,
       "week_52_low": 504.41,
       "history_90d": [
-        688.0,
         688.4,
         651.4,
         662.8,
@@ -225,20 +224,20 @@
         589.8,
         597.4,
         598.0,
-        599.8
+        602.2,
+        602.9
       ],
       "status": "green"
     },
     "HSBA.L": {
       "name": "HSBC",
-      "price": 1220.21,
-      "change_pct_1d": -0.84,
-      "change_pct_5d": 2.37,
-      "change_pct_30d": -9.91,
+      "price": 1220.2,
+      "change_pct_1d": 0.39,
+      "change_pct_5d": 1.99,
+      "change_pct_30d": -9.41,
       "week_52_high": 1610.0,
       "week_52_low": 1119.0,
       "history_90d": [
-        1509.91,
         1497.51,
         1436.92,
         1442.12,
@@ -301,16 +300,16 @@
         1201.0,
         1218.0,
         1230.6,
-        1220.21
+        1215.4,
+        1220.2
       ],
       "status": "green"
     }
   },
   "sonia": {
-    "rate": 3.9855,
-    "change_1d": 0.0007,
+    "rate": 3.9844,
+    "change_1d": -0.0011,
     "history_90d": [
-      3.7313,
       3.7309,
       3.731,
       3.7311,
@@ -399,7 +398,8 @@
       3.9863,
       3.9842,
       3.9848,
-      3.9855
+      3.9855,
+      3.9844
     ],
     "status": "green"
   },
