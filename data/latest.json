@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-30T14:53:37Z",
+  "updated_at": "2026-12-31T15:04:29Z",
   "prices": {
     "BARC.L": {
       "name": "Barclays",
-      "price": 411.15,
-      "change_pct_1d": 0.19,
-      "change_pct_5d": 1.64,
-      "change_pct_30d": -3.91,
+      "price": 408.6,
+      "change_pct_1d": -0.38,
+      "change_pct_5d": 1.28,
+      "change_pct_30d": -1.99,
       "week_52_high": 538.3,
       "week_52_low": 361.35,
       "history_90d": [
@@ -73,16 +73,17 @@
         408.15,
         409.75,
         410.35,
-        411.15
+        410.15,
+        408.6
       ],
       "status": "green"
     },
     "LLOY.L": {
       "name": "Lloyds",
-      "price": 95.26,
-      "change_pct_1d": 0.17,
-      "change_pct_5d": 2.89,
-      "change_pct_30d": -2.93,
+      "price": 94.64,
+      "change_pct_1d": -0.34,
+      "change_pct_5d": 1.79,
+      "change_pct_30d": -1.83,
       "week_52_high": 123.1,
       "week_52_low": 84.64,
       "history_90d": [
@@ -149,16 +150,17 @@
         94.14,
         94.64,
         95.1,
-        95.26
+        94.96,
+        94.64
       ],
       "status": "green"
     },
     "NWG.L": {
       "name": "NatWest",
-      "price": 602.9,
-      "change_pct_1d": 0.12,
-      "change_pct_5d": 2.95,
-      "change_pct_30d": 1.26,
+      "price": 599.4,
+      "change_pct_1d": -0.23,
+      "change_pct_5d": 1.63,
+      "change_pct_30d": 1.83,
       "week_52_high": 788.2,
       "week_52_low": 504.41,
       "history_90d": [
@@ -225,16 +227,17 @@
         597.4,
         598.0,
         602.2,
-        602.9
+        600.8,
+        599.4
       ],
       "status": "green"
     },
     "HSBA.L": {
       "name": "HSBC",
-      "price": 1220.2,
-      "change_pct_1d": 0.39,
-      "change_pct_5d": 1.99,
-      "change_pct_30d": -9.41,
+      "price": 1215.6,
+      "change_pct_1d": -0.12,
+      "change_pct_5d": 1.22,
+      "change_pct_30d": -7.9,
       "week_52_high": 1610.0,
       "week_52_low": 1119.0,
       "history_90d": [
@@ -301,16 +304,16 @@
         1218.0,
         1230.6,
         1215.4,
-        1220.2
+        1217.0,
+        1215.6
       ],
       "status": "green"
     }
   },
   "sonia": {
-    "rate": 3.9844,
-    "change_1d": -0.0011,
+    "rate": 3.9856,
+    "change_1d": 0.0012,
     "history_90d": [
-      3.7309,
       3.731,
       3.7311,
       3.7316,
@@ -399,7 +402,8 @@
       3.9842,
       3.9848,
       3.9855,
-      3.9844
+      3.9844,
+      3.9856
     ],
     "status": "green"
   },
@@ -429,14 +433,14 @@
       "published_at": "Thu, 26 Nov 2026 15:00:00 Z"
     },
     {
-      "title": "Financial Stability in Focus: Outcomes of the FPC\u2019s review of the bank capital framework",
-      "url": "https://www.bankofengland.co.uk/financial-stability-in-focus/2026/fsif-outcomes-of-the-fpcs-review-of-the-bank-capital-framework",
+      "title": "Financial Stability Report - November 2026",
+      "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
       "source": "Bank of England",
       "published_at": "Thu, 26 Nov 2026 10:30:00 Z"
     },
     {
-      "title": "Financial Stability Report - November 2026",
-      "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+      "title": "Financial Stability in Focus: Outcomes of the FPC\u2019s review of the bank capital framework",
+      "url": "https://www.bankofengland.co.uk/financial-stability-in-focus/2026/fsif-outcomes-of-the-fpcs-review-of-the-bank-capital-framework",
       "source": "Bank of England",
       "published_at": "Thu, 26 Nov 2026 10:30:00 Z"
     },
