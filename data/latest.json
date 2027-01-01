@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T15:04:29Z",
+  "updated_at": "2027-01-01T15:37:16Z",
   "prices": {
     "BARC.L": {
       "name": "Barclays",
@@ -433,14 +433,14 @@
       "published_at": "Thu, 26 Nov 2026 15:00:00 Z"
     },
     {
-      "title": "Financial Stability Report - November 2026",
-      "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+      "title": "Financial Stability in Focus: Outcomes of the FPC\u2019s review of the bank capital framework",
+      "url": "https://www.bankofengland.co.uk/financial-stability-in-focus/2026/fsif-outcomes-of-the-fpcs-review-of-the-bank-capital-framework",
       "source": "Bank of England",
       "published_at": "Thu, 26 Nov 2026 10:30:00 Z"
     },
     {
-      "title": "Financial Stability in Focus: Outcomes of the FPC\u2019s review of the bank capital framework",
-      "url": "https://www.bankofengland.co.uk/financial-stability-in-focus/2026/fsif-outcomes-of-the-fpcs-review-of-the-bank-capital-framework",
+      "title": "Financial Stability Report - November 2026",
+      "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
       "source": "Bank of England",
       "published_at": "Thu, 26 Nov 2026 10:30:00 Z"
     },
